@@ -1,0 +1,9 @@
+# Ignore the virtual environment folder
+my_env/
+venv/
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
+
+# We WANT to upload the requirements.txt, .py files, and the .h5 model.
